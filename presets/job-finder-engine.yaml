@@ -1,0 +1,28 @@
+# Job Finder Engine — Agentic OS Bridge Preset
+# Drop this file into ~/projects/agentic-os/presets/ to register
+# the Job Finder Engine as an Agentic OS agent.
+name: "job-finder-engine"
+label: "Job Finder Engine"
+description: "Overpowered job search system: scrape, ML match, track, and auto-apply"
+category: "job-search"
+tags:
+  - job-search
+  - scraping
+  - ml-matching
+  - automation
+required_toolsets:
+  - terminal
+  - web
+fields:
+  - name: action
+    type: select
+    required: true
+    options:
+      - run_scrape
+      - ml_rescore
+      - generate_report
+      - status
+    default: status
+timeout: 600
+command: "cd ~/projects/job-finder-engine && python -c \"from app.main import app; import uvicorn; uvicorn.run(app, host='0.0.0.0', port=5002)\""
+health_endpoint: "http://localhost:5002/api/health"

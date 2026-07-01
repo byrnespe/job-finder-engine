@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+.venv/
+venv/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Config
+.env
+config.local.yaml
+
+# Frontend
+node_modules/
+dist/
+.next/
+.vite/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Artifacts
+*.log
+reports/
+backups/
+
+# Resume templates (generated)
+resumes/tailored/
+resumes/cover_letters/
+
+# Scrape cache
+scraper_cache/
