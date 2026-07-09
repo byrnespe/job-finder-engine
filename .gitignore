@@ -45,3 +45,8 @@ resumes/cover_letters/
 
 # Scrape cache
 scraper_cache/
+cmm-*
+resume_*
+figma-*
+~$*
+research/

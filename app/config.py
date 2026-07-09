@@ -40,6 +40,12 @@ class Settings(BaseSettings):
     has_degree: bool = False
     max_commute_miles: int = 60
     
+    # Proximity — locations within ~40 min of Asbury Park
+    nearby_locations: list[str] = [
+        "Hazlet, NJ", "Holmdel, NJ", "Woodbridge, NJ", "Rahway, NJ",
+    ]
+    remote_keywords: list[str] = ["Remote", "remote", "REMOTE", "Hybrid", "hybrid", "Telecommute"]
+
     # Scraping
     brightdata_proxy: str = ""
     linkedin_cookie: str = ""

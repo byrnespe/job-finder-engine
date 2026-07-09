@@ -22,6 +22,7 @@ async def list_jobs(
     company: Optional[str] = None,
     title: Optional[str] = None,
     search: Optional[str] = None,
+    proximity: Optional[str] = Query(None, pattern="^(nearby|remote|all)$"),
     db: Session = Depends(get_db),
 ):
     """List jobs with filtering, sorting, and pagination."""
@@ -42,6 +43,14 @@ async def list_jobs(
         query = query.filter(
             Job.title.ilike(f"%{search}%") | Job.company.ilike(f"%{search}%")
         )
+    # Proximity filter
+    from ..config import settings
+    if proximity == "nearby":
+        query = query.filter(Job.location.in_(settings.nearby_locations))
+    elif proximity == "remote":
+        import sqlalchemy as sa
+        remote_conditions = [Job.location.ilike(f"%{kw}%") for kw in settings.remote_keywords]
+        query = query.filter(sa.or_(*remote_conditions))
     if status == "applied":
         query = query.filter(Job.applied == True)
     elif status == "unapplied":

@@ -4,6 +4,8 @@ import uvicorn
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
+from pathlib import Path
+from fastapi.responses import FileResponse
 from .config import settings
 from .database import init_db
 
@@ -13,6 +15,14 @@ app = FastAPI(
     docs_url="/api/docs",
     redoc_url="/api/redoc",
 )
+
+# Serve the dashboard at /
+STATIC_DIR = Path(__file__).resolve().parent.parent / "static"
+dashboard_path = STATIC_DIR / "dashboard.html"
+
+@app.get("/")
+async def dashboard():
+    return FileResponse(str(dashboard_path))
 
 # CORS
 app.add_middleware(
