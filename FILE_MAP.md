@@ -1,11 +1,12 @@
 # FILE_MAP — job-finder-engine
 
 Auto-generated: 2026-07-18
-Total files: 44
+Total files: 45
 
 | File | Type | Description |
 |------|------|-------------|
 | `DEPRECATED.md` | Markdown | Documentation |
+| `FILE_MAP.md` | Markdown | Auto-generated file index |
 | `README.md` | Markdown | Project overview / human entry point |
 | `ROUNDTABLE_JOB_FINDER_ENGINE.md` | Markdown | Documentation |
 | `cmm-cheat-sheet.html` | HTML | HTML page |

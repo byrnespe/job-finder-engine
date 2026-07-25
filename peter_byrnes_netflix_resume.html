@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Peter Byrnes — Resume</title>
+<style>
+  @page {
+    size: letter;
+    margin: 0.75in 0.75in 0.75in 0.75in;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    font-size: 10.5pt;
+    line-height: 1.45;
+    color: #1a1a1a;
+    max-width: 7.5in;
+    margin: 0 auto;
+  }
+  h1 {
+    font-size: 24pt;
+    letter-spacing: 2px;
+    text-align: center;
+    margin-bottom: 2pt;
+    font-weight: 700;
+  }
+  .contact {
+    text-align: center;
+    font-size: 9.5pt;
+    color: #333;
+    margin-bottom: 14pt;
+  }
+  .contact a { color: #333; text-decoration: none; }
+  .contact a:hover { text-decoration: underline; }
+  hr {
+    border: none;
+    border-top: 1.5px solid #222;
+    margin: 12pt 0 10pt 0;
+  }
+  h2 {
+    font-size: 12pt;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-bottom: 6pt;
+    font-weight: 700;
+  }
+  .summary {
+    font-size: 10.5pt;
+    line-height: 1.45;
+    margin-bottom: 4pt;
+  }
+  .skills-block {
+    font-size: 10pt;
+    line-height: 1.55;
+    margin-bottom: 4pt;
+  }
+  .skills-block strong {
+    display: inline-block;
+    min-width: 110px;
+  }
+  .project {
+    margin-bottom: 8pt;
+  }
+  .project-title {
+    font-weight: 700;
+    font-size: 10.5pt;
+  }
+  .project-tag {
+    font-style: italic;
+    color: #555;
+    font-size: 9.5pt;
+  }
+  .project ul {
+    margin: 2pt 0 0 16pt;
+    list-style-type: disc;
+  }
+  .project li {
+    font-size: 10pt;
+    margin-bottom: 1pt;
+  }
+  .exp-entry {
+    margin-bottom: 10pt;
+  }
+  .exp-header {
+    display: flex;
+    justify-content: space-between;
+    font-weight: 700;
+    font-size: 10.5pt;
+    margin-bottom: 1pt;
+  }
+  .exp-role {
+    font-style: italic;
+    font-weight: 600;
+    font-size: 10pt;
+    margin-bottom: 2pt;
+  }
+  .exp-entry ul {
+    margin: 2pt 0 0 16pt;
+    list-style-type: disc;
+  }
+  .exp-entry li {
+    font-size: 10pt;
+    margin-bottom: 1.5pt;
+    line-height: 1.4;
+  }
+  .edu {
+    font-size: 10pt;
+    line-height: 1.5;
+    margin-bottom: 4pt;
+  }
+  .footer {
+    text-align: center;
+    font-size: 8pt;
+    color: #999;
+    margin-top: 12pt;
+    font-style: italic;
+  }
+</style>
+</head>
+<body>
+
+<h1>PETER BYRNES</h1>
+<div class="contact">
+New Providence, NJ (NYC Metro) &ensp;|&ensp; (908) 723-2287 &ensp;|&ensp; pete@mazda.bz &ensp;|&ensp; github.com/peterbyrnes1107 &ensp;|&ensp; linkedin.com/in/peterabyrnes
+</div>
+
+<hr>
+
+<h2>Professional Summary</h2>
+<p class="summary">
+Self-taught software engineer building production applications with Python, JavaScript, and modern AI/ML stacks. Ten+ shipped projects across web apps, AI agent orchestration, trading systems, and ecommerce platforms. Combined 5+ years of operations leadership in high-volume retail environments — designing data pipelines, automating workflows, and driving measurable efficiency gains (15–50% improvements in conversion, cycle time, and satisfaction). Seeking a software engineering role where I can build systems that operate at scale.
+</p>
+
+<hr>
+
+<h2>Technical Skills</h2>
+<div class="skills-block">
+<strong>Languages:</strong> Python, JavaScript/TypeScript, SQL, Bash<br>
+<strong>Frameworks:</strong> Flask, FastAPI, React, Node.js, TanStack Start, Express<br>
+<strong>AI &amp; Data:</strong> LLM orchestration, LangChain, Pandas, agent-based systems, RAG pipelines<br>
+<strong>Infrastructure:</strong> Linux, Git, CI/CD, SQLite, PostgreSQL, Docker, REST APIs<br>
+<strong>Platforms:</strong> Stripe, Supabase, Cloudflare Workers, Robinhood API, n8n, Salesforce, VinSolutions
+</div>
+
+<hr>
+
+<h2>Software Engineering Projects</h2>
+
+<div class="project">
+  <div class="project-title">Agentic OS <span class="project-tag">— AI Agent Orchestration Kernel</span></div>
+  <ul>
+    <li>Designed and built a multi-agent orchestration system supporting 26 specialized agent types with autonomous scheduling, cross-agent delegation, and persistent memory.</li>
+    <li>Implemented cron-based job scheduling, health monitoring, and self-healing service recovery. Deployed in production as the core infrastructure for an AI consulting practice.</li>
+  </ul>
+</div>
+
+<div class="project">
+  <div class="project-title">Job Dashboard Engine <span class="project-tag">— Flask + SQLite + AI Matching</span></div>
+  <ul>
+    <li>Full-stack job aggregation and matching platform with automated scraper pipelines collecting listings daily and ML-based ranking to match candidates to roles.</li>
+    <li>Production deployment with CI/CD on Linux infrastructure.</li>
+  </ul>
+</div>
+
+<div class="project">
+  <div class="project-title">Must Luv Dogs <span class="project-tag">— TanStack Start + Supabase + Stripe</span></div>
+  <ul>
+    <li>Full-stack ecommerce platform with Supabase auth/database, Stripe payment integration, and TanStack Start frontend. Production deployment with real payment processing.</li>
+  </ul>
+</div>
+
+<div class="project">
+  <div class="project-title">Robinhood Trading Bot <span class="project-tag">— Algorithmic Trading</span></div>
+  <ul>
+    <li>Developed automated trading system using Bollinger Bands and moving-average strategies with the Robinhood API. Paper-traded with risk management rules including stop-loss and position sizing.</li>
+  </ul>
+</div>
+
+<div class="project">
+  <div class="project-title">Asbury AI Solutions Dashboard <span class="project-tag">— FastAPI Consulting Platform</span></div>
+  <ul>
+    <li>Production consulting management dashboard with client tracking, project management, Stripe invoicing, and automated CRM workflows serving active consulting clients.</li>
+  </ul>
+</div>
+
+<hr>
+
+<h2>Professional Experience</h2>
+
+<div class="exp-entry">
+  <div class="exp-header">
+    <span>Schwartz Mazda — Shrewsbury, NJ</span>
+    <span>2019 – Present</span>
+  </div>
+  <div class="exp-role">Sales Consultant &amp; Cross-Functional Operations Lead</div>
+  <ul>
+    <li>Consistently top-ranked sales performer with Customer Satisfaction Index scores above 95%.</li>
+    <li>Built a real-time service operations dashboard integrating repair-order and CRM data, giving management live visibility into parts delays and technician utilization — <strong>reduced average vehicle cycle time by 20%</strong> and improved scheduling accuracy.</li>
+    <li>Designed an AI-assisted phone scripting system combined with CRM workflow automation, <strong>increasing lead conversion by over 15%</strong> while standardizing customer touchpoints.</li>
+    <li>Developed and deployed a post-sale digital feedback system achieving a <strong>96% response rate</strong> — data from the system eliminated scheduling bottlenecks and cut courtesy-vehicle extensions by <strong>more than 50%</strong>.</li>
+    <li>Served as the primary cross-functional bridge between sales, service, and finance departments, improving handoff quality and end-to-end customer experience.</li>
+  </ul>
+</div>
+
+<div class="exp-entry">
+  <div class="exp-header">
+    <span>N.J. Auto Pros — Neptune, NJ</span>
+    <span>2020 – 2022</span>
+  </div>
+  <div class="exp-role">Founding Sales &amp; Operations Associate</div>
+  <ul>
+    <li>Launched a used-vehicle dealership from zero inventory, scaling to <strong>65+ vehicles</strong> within two years with compliant operations.</li>
+    <li>Managed full vehicle delivery pipeline — lender financing, NJ DMV titling/registration, insurance, logistics — ensuring on-time, compliant customer handoffs.</li>
+    <li>Built foundational sales processes, CRM usage standards, and customer acquisition playbook.</li>
+  </ul>
+</div>
+
+<hr>
+
+<h2>Education</h2>
+<div class="edu">
+<strong>A.S. Business Administration</strong> (In Progress) — Brookdale Community College<br>
+<strong>Self-Directed Engineering Education</strong> — 10+ production applications, continuous learning in AI/ML systems, software architecture, and cloud deployment
+</div>
+
+<div class="footer">Optimized for AI matching</div>
+
+</body>
+</html>

@@ -11,14 +11,14 @@ if [ ! -d ".venv" ]; then
 fi
 
 # Activate and install
-source .venv/bin/activate
+source ..venv/bin/activate
 pip install --upgrade pip
 pip install -r requirements.txt
 
 echo "✅ Dependencies installed"
 echo ""
 echo "To run:"
-echo "  source .venv/bin/activate"
+echo "  source ..venv/bin/activate"
 echo "  python -m app.main"
 echo ""
 echo "Or use the one-liner:"
